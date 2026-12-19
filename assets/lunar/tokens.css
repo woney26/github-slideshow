@@ -1,0 +1,95 @@
+/* Lunar design tokens — generated from assets/lunar/tokens.json.
+ * Themes: dark (Moon, default) and light (Sun). Switch with data-theme="light" or the
+ * <html class="light"> that _layouts/presentation.html sets from _config.yml solarized.theme. */
+
+@font-face {
+  font-family: 'League Gothic';
+  src: url('fonts/league-gothic.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+}
+
+:root, [data-theme="dark"], html.dark {
+  --base03: #002b36;
+  --base02: #073642;
+  --base01: #586e75;
+  --base00: #657b83;
+  --base0: #839496;
+  --base1: #93a1a1;
+  --base2: #eee8d5;
+  --base3: #fdf6e3;
+  --accent-yellow: #b58900;
+  --accent-orange: #cb4b16;
+  --accent-red: #dc322f;
+  --accent-magenta: #d33682;
+  --accent-violet: #6c71c4;
+  --accent-blue: #268bd2;
+  --accent-cyan: #2aa198;
+  --accent-green: #859900;
+  --surface: var(--base03);
+  --surface-raised: var(--base02);
+  --text: var(--base1);
+  --text-strong: var(--base2);
+  --text-muted: var(--base0);
+  --link: #4aa3e2;
+  --link-hover: #78b9e6;
+  --focus-ring: var(--accent-blue);
+  --hairline: var(--base01);
+  --frame: var(--text);
+  --selection-bg: var(--accent-magenta);
+  --selection-text: #ffffff;
+  --progress-track: rgba(0,0,0,0.2);
+  --progress-fill: var(--accent-blue);
+  --quote-surface: rgba(255,255,255,0.05);
+  --code-surface: #272822;
+  --code-text: #dddddd;
+  --code-keyword: #f92672;
+  --code-string: #a6e22e;
+  --code-attr: #bf79db;
+  --code-inline: #66d9ef;
+  --code-comment: #75715e;
+}
+
+[data-theme="light"], html.light {
+  --surface: var(--base3);
+  --surface-raised: var(--base2);
+  --text: var(--base02);
+  --text-strong: var(--base03);
+  --text-muted: var(--base01);
+  --link: #1f6fa8;
+  --link-hover: #1a6091;
+  --focus-ring: var(--accent-blue);
+  --hairline: var(--base1);
+  --frame: var(--text);
+  --selection-bg: var(--accent-magenta);
+  --progress-track: rgba(0,0,0,0.08);
+  --progress-fill: var(--accent-blue);
+  --quote-surface: rgba(0,0,0,0.04);
+}
+
+:root {
+  --font-display: "League Gothic", Impact, sans-serif;
+  --font-sans: Lato, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --font-mono: monospace;
+  --space-1: 5px;
+  --space-2: 8px;
+  --space-3: 15px;
+  --space-4: 20px;
+  --space-5: 40px;
+  --slide-margin: 10%;
+  --radius-none: 0px;
+  --shadow-hairline: 0px 0px 2px rgba(0,0,0,0.2);
+  --shadow-frame: 0 0 10px rgba(0,0,0,0.15);
+  --shadow-code: 0px 5px 15px rgba(0,0,0,0.15);
+  --shadow-lift: 0 0 20px rgba(0,0,0,0.55);
+  --stroke-hairline: 1px;
+  --stroke-focus: 2px;
+  --stroke-progress: 3px;
+  --stroke-frame: 4px;
+  --slide-width: 1000px;
+  --slide-height: 920px;
+  --slide-scale-min: 0.2;
+  --slide-scale-max: 1.5;
+  --measure-quote: 70%;
+  --measure-code: 90%;
+}
