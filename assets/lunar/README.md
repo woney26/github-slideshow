@@ -16,14 +16,9 @@ Full reference (tokens, usage notes, components, guidelines): https://claude.ai/
 
 ## Using the theme in the slideshow
 
-The slideshow still uses `moon.css`; nothing changes until you opt in. To switch, replace the theme and highlighting lines in `_includes/head.html` with:
+The slideshow uses Lunar: `_includes/head.html` loads `tokens.css` and `reveal-theme.css` in place of `theme/moon.css` and `lib/css/monokai.css`.
 
-```html
-<link rel="stylesheet" href="{{site.baseurl}}/assets/lunar/tokens.css">
-<link rel="stylesheet" href="{{site.baseurl}}/assets/lunar/reveal-theme.css">
-```
-
-Then `solarized.theme` in `_config.yml` (`dark` or `light`) picks the theme, through the class that `_layouts/presentation.html` already puts on `<html>`.
+`solarized.theme` in `_config.yml` (`dark` or `light`) picks the theme, through the class that `_layouts/presentation.html` puts on `<html>`. To go back to Moon, restore those two `<link>` lines in `head.html`.
 
 ## What differs from Moon
 
